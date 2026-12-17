@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — Fan Chenxuan</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">Fan Chenxuan</a>
+  <nav>
+    <a href="index.html#work">Work</a>
+    <a href="cv.html">CV</a>
+    <a href="https://github.com/yyr123456789">GitHub</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="#" onclick="window.print();return false;">Print</a>
+  </nav>
+</header>
+
+<main class="cv">
+  <header>
+    <h1>Fan Chenxuan</h1>
+    <p class="contact">
+      Internet of Things Engineering · NUIST–SETU joint programme<br>
+      <a href="mailto:418955330@qq.com">418955330@qq.com</a> · 189 5869 3809 ·
+      <a href="https://github.com/yyr123456789">github.com/yyr123456789</a>
+    </p>
+  </header>
+
+  <h2>Profile</h2>
+  <p>Third-year Internet of Things Engineering student on the NUIST–SETU joint programme. I like the point where
+    software meets the physical world: cameras, microcontrollers and the small protocols that connect them. My current
+    work is a micro:bit robot that recognises faces and protects the face data it keeps.</p>
+
+  <h2>Education</h2>
+  <div class="row">
+    <div><strong>NUIST–SETU joint programme</strong> — BEng-level study, Internet of Things Engineering</div>
+    <div class="when">2024.09 – 2028.06 (expected)</div>
+  </div>
+  <p class="small">Coursework: embedded systems, computer networks, cloud computing (AWS Academy), databases (MongoDB),
+    programming and data structures.</p>
+
+  <h2>Awards and scholarships</h2>
+  <ul>
+    <li>University scholarship, second class — one award</li>
+    <li>University scholarship, third class — one award</li>
+  </ul>
+
+  <h2>Selected project</h2>
+  <div class="row">
+    <div><strong>FaceGate — micro:bit face-recognition robot</strong></div>
+    <div class="when">2026</div>
+  </div>
+  <ul>
+    <li>Built a four-wheeled micro:bit car that detects, recognises and rejects faces and reports the result on a 5×5 LED matrix.</li>
+    <li>Implemented the recognition pipeline in Python: Haar detection, a mean-centred 32×32 descriptor, cosine matching and a three-frame vote (0.86 genuine vs 0.67 impostor, threshold 0.70).</li>
+    <li>Designed the privacy layer: per-identity salt, HMAC-SHA256 face hash, sealed template; no images stored. 47 unit tests cover the protocol, the vault, the recogniser and the decision logic.</li>
+    <li>Ran the project as four Agile sprints (65/65 story points); version control on GitHub with role branches and a full commit history.</li>
+    <li><a href="https://github.com/yyr123456789/ProjectRobot2_2026">github.com/yyr123456789/ProjectRobot2_2026</a> ·
+        <a href="https://www.bilibili.com/video/BV127mRzKEHL">demo video</a></li>
+  </ul>
+
+  <h2>Technical skills</h2>
+  <ul>
+    <li><strong>Languages:</strong> Python (primary), MicroPython, basic C, SQL, HTML/CSS</li>
+    <li><strong>Embedded:</strong> micro:bit v2, UART/serial links, PWM motor control, sensor integration</li>
+    <li><strong>Vision:</strong> OpenCV, NumPy, Pillow; descriptors, thresholds and error analysis</li>
+    <li><strong>Tools:</strong> Git and GitHub, Linux command line, AWS Academy, MongoDB, Excel</li>
+  </ul>
+
+  <h2>Languages</h2>
+  <ul>
+    <li>Chinese — native</li>
+    <li>English — professional working proficiency (joint programme taught in English)</li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li>Portfolio: <a href="https://yyr123456789.github.io/portfolio/">yyr123456789.github.io/portfolio</a></li>
+    <li>GitHub: <a href="https://github.com/yyr123456789">github.com/yyr123456789</a></li>
+  </ul>
+
+  <p class="print-hint">Use the Print link above to save this page as a PDF.</p>
+</main>
+
+<footer>
+  Fan Chenxuan · 2026
+</footer>
+
+</body>
+</html>
