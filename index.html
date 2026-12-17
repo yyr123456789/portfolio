@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fan Chenxuan — IoT and embedded systems</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">Fan Chenxuan</a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="cv.html">CV</a>
+    <a href="https://github.com/yyr123456789">GitHub</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">IoT engineering · NUIST–SETU joint programme</p>
+  <h1>Small robots that<br>recognise a face.</h1>
+  <p class="lede">I build embedded systems that talk to the physical world — a micro:bit car that knows who is in front of it,
+    shows that person's number on a 5×5 LED matrix and refuses anyone it has not been introduced to.</p>
+  <p class="actions">
+    <a class="btn" href="#work">See the project</a>
+    <a class="btn ghost" href="cv.html">Read the CV</a>
+    <a class="btn ghost" href="https://www.bilibili.com/video/BV127mRzKEHL">Watch the demo</a>
+  </p>
+</section>
+
+<section id="work" class="section">
+  <h2>Selected work</h2>
+  <article class="card">
+    <div class="card-head">
+      <h3>FaceGate — a micro:bit face-recognition robot</h3>
+      <p class="meta">Project Robot 2 · 2026 · Python, MicroPython, OpenCV, Git</p>
+    </div>
+    <p>A four-wheeled Yahboom chassis carries a micro:bit v2 and a camera module on a mast. The module finds a face,
+      describes it and compares it with a small gallery of enrolled people; the micro:bit shows the recognised person's number
+      on its LED matrix and drives the wheels for a moment. Anyone who is not enrolled gets an X and the motors stay stopped.</p>
+    <div class="grid">
+      <figure>
+        <img src="assets/assembled.jpg" alt="The assembled robot on a desk">
+        <figcaption>Assembled: chassis, board and camera module.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/enrolment.jpg" alt="The robot during enrolment">
+        <figcaption>Enrolment: the module reports the count.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/live.jpg" alt="A live test with a face boxed on screen">
+        <figcaption>Live test: the face is boxed on screen.</figcaption>
+      </figure>
+    </div>
+    <ul class="facts">
+      <li><strong>Recognition</strong> — 32×32 descriptor, mean-centred cosine matching; 0.86 genuine, 0.67 closest impostor, threshold 0.70.</li>
+      <li><strong>Privacy</strong> — salted HMAC-SHA256 hash and a sealed template; no image is ever stored.</li>
+      <li><strong>Engineering</strong> — 47 unit tests, an ASCII frame protocol with CRC-16, a three-frame vote and a 2.5 s cooldown.</li>
+      <li><strong>Agile</strong> — four sprints, 65 of 65 story points, backlog and burndown in Excel, Git with four role branches.</li>
+    </ul>
+    <p class="links">
+      <a href="https://github.com/yyr123456789/ProjectRobot2_2026">Source code</a> ·
+      <a href="https://www.bilibili.com/video/BV127mRzKEHL">Demo video</a>
+    </p>
+  </article>
+</section>
+
+<section class="section alt">
+  <h2>What I work with</h2>
+  <ul class="chips">
+    <li>Python</li>
+    <li>OpenCV</li>
+    <li>NumPy</li>
+    <li>MicroPython</li>
+    <li>micro:bit</li>
+    <li>Git / GitHub</li>
+    <li>UART and serial protocols</li>
+    <li>Linux</li>
+    <li>AWS Academy</li>
+    <li>MongoDB</li>
+  </ul>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p><a href="mailto:418955330@qq.com">418955330@qq.com</a> · <a href="https://github.com/yyr123456789">github.com/yyr123456789</a></p>
+  <p class="print-hint">A one-page CV is available at <a href="cv.html">cv.html</a>.</p>
+</section>
+
+<footer>
+  Fan Chenxuan · Internet of Things Engineering, NUIST–SETU joint programme · 2026
+</footer>
+
+</body>
+</html>
